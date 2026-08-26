@@ -1,0 +1,6 @@
+{
+  "name": "RealLovers",
+  "description": "Mobile-first social relationship app for sharing romantic moments, relationship milestones, stories, and connecting with couples and singles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
